@@ -1,0 +1,44 @@
+CARGILL 
+
+
+# can you find all the pairs of elements whose difference is equal to given number
+ 
+# number = [1,5,3,4,2, 6]
+# target number = 2
+def find_pairs(numbers: list[int], target: int) -> list[tuple[int,int]]:
+   seen:set[int] = set()
+   pairs: set[tuple[int,int]] = set()
+   for num in numbers:
+     if(num - target) in seen:
+       pairs.add((num - target, num))
+     if(num + target) in seen:
+       pairs.add((num, num + target))
+     seen.add(num)
+
+   return pairs
+
+numbers = [1,5,3,4,2, 6]
+target = 2  
+print(find_pairs(numbers, target))
+
+      
+how do you evaluate rag system, 
+what is RAGAS
+    types of distant metrices  
+       
+how do you evaluate RAG
+WHY DO WE USE LANGGRAPH, LANGSMITH 
+IN AI what is encoder , decoder, cross-encoder. 
+you payment agteway is secure, how does failed transaction being handled
+if transaction get failed where does this session stay, and how do you retry again  that session
+
+embedding vs vector 
+
+
+
+
+
+
+
+
+
