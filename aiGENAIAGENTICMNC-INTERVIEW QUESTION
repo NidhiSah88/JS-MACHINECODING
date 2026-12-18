@@ -1,0 +1,117 @@
+PWC: explain chunking strategy
+how agents makes decision
+explain complete workflow of agents
+POC goes to production what changes you have to make, what tech stacks you have used, which db you have used in production in agentic ai.
+where did you store you data in db how didn you optimize its cost
+which type of pdf was there.
+what your experience of production level
+diff between chunking and tokenization,
+vectors, tokens explain, witgout db can we work with ai, 
+whats retreival process, how search is done in ai when user gives prompts explain process .
+top sampling top-k seraching mechanism.
+how did you analyze RAG output  , how give you score,
+for finetuning which model , algorithm used. 
+rag vs agentic ai
+development vs production
+handle cost optimization, scalability, monitoring, what no of used you your app is using.
+
+exl:
+count frequency of character in a string,
+how did you reduce latency in production in ai app
+how to improve performance of rag application in production
+redis, caching.. what caching strategy you will use in production. explain all diff type of caching techniques available
+advantage of semantic search, alsoa diff keyword search vs sematic search
+why do we use vector db
+how bedrock work, how bedrock help in security, how we apply security guardral. how ours security is managed
+why langraph not langchain, draw graph,node , whoch nodes communicates which node in langchain
+how did you handle load in application in production at infrastructire vs application level
+if you have multiple tenant and their db is stored in vector db how did you retrieve tanat data so that it dodnot get mixed mena tenant a data is not mixed with tanant b.
+component of ai agent--- agent architecture -- memory , tool, etc
+how did you handle retrieval side data in production when chunking is correct
+
+EPAM:
+python what decorator, generator,
+how garbage collection work in python,
+reference counter in python,
+multithreading vs multiprocessing in detail
+concurrency vs parallelism
+GIL and its signifance, what problem do we get 
+code longest substring wothout repeating character
+different chunking strategies, what we can use
+how do we monitor ai application
+checkpointer vs state diff,
+explain node, state
+checkpointer use in diff scenarios
+sharding, partioning
+what we have used in db optimization
+when we call llm api key , data might get exposed the ther will be security vulnerability, how we will hanlde it -- aws bedrock, foundation model use kro for this 
+dependency injection in fast api
+pydantic in fast api
+
+
+infosys:
+no of user of your production project.
+chunking strategy used,
+what type of document(like extrenal doc etc)  in rag llm
+rag pipeline explain
+how did you load document in rag 
+system prompt vs user prompt
+multithreading vs multiprocessing
+GIL in pythoon
+ai hallucinate why? --llm parameters
+RAG pipeline response evalution statregy
+performance metrics ko analyse ko kya use kiya.
+
+hashedin delliote gen ai
+count word in para using dict in python
+code: rotate the array , find the index of a word after rotating leet code
+what is context window, rag, agnetic ai, lemmetization, bais vs variance, 
+how will you overcome overfitting
+what is the working of random forest in data science
+why use R2 not adj R2
+azure cloud related familarity
+
+
+
+delloitte r generative AI. 
+Question one, Python programming. 
+Consider a JSON file containing multiple records with user name, email address. 
+Some records have empty email value. How would you replace them, those empty values with default email address? Question two, agentic AI and AI operations.
+What are ops agents and why do we need them? Can you explain a technical implementation of an ops agent? 
+What are the key components involved in building an autonomous operation agents? RAG architecture में, explain the RAG architecture, 
+how you have implemented, what chunking strategies you have used. With embedding model you have used in your RAG implementation? 
+What happens if business wants to change embedding model tomorrow? Will the existing application continue working? 
+What retrieval strategies you have implemented? How would you choose hybrid search over vector search alone?
+The next question is RAG enterprise and security access. This question I am enterprise React security access control. 
+Consider an enterprise React chatbot containing 100 documents. A particular user has access to only 10 documents. 
+How do you ensure that chatbot generates answers using only those 10 authorized documents? 
+How would you implement document-level access control in Azure AI Search. Next question is document processing and information extraction. 
+Question one: Suppose a business provides hundreds of documents in different, different formats and layouts along with a predefined list of 
+fields that need to be extracted and stored in Excel. 
+How would you design the high-level architecture during? Next question: During document processing, how do you pass the entire document 
+directly to the LLM or use another approach? Next question: How would you handle large documents that exceed the LLM context window? 
+Next question: What is the role, what role does Azure AI Document Intelligence play in the architecture? Next section is generative AI project 
+challenges. What are the major challenges you have faced while developing GenAI projects? How do you handle hallucination and irrelevant document
+retrieval? How did you ensure safe execution and autonomous action in your agentic AI application? 
+How did you optimize latency cost and latency?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
