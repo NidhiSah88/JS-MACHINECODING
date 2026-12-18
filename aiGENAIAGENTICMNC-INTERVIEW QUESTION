@@ -97,10 +97,39 @@ How did you optimize latency cost and latency?
 
 
 
+capidemini Azure AI Engineer interview experience. 
+Topic Azure AI Foundry and Azure fundamentals. Question one, 
+what is Microsoft Foundry, formerly Azure AI Foundry? How is Azure OpenAI different from Microsoft Foundry? 
+What knowledge sources, knowledge bases and knowledge bases? How does indexing works in Azure AI Search? 
+What is AI landing zone? Next question is agentic AI MCP A to A. Question one, what is Microsoft agent framework?
+What is the difference between LangGraph and Microsoft agent framework? What is MCP? What are MCP host, client, server? 
+What is A2A communication? What are agent guardrails and content safety? Python application development Question one, 
+why is FastAPI useful in AI application? Question two, which framework have you used with FastAPI? Question three,
+how would you generate agents with REST API? Question four, how comfortable are you with Python? Question five, 
+how would you use GitHub Copilot in development as your security and development section? Question one, how can FastAPI 
+retrieve secrets from Azure Key Vault? What is managed identity and why it is used? What is the difference between system
+assigned and user assigned managed identity? Question four, Azure Container Apps versus AKS. When would you choose each? 
+Question five, how would you design an Azure AI application deployment Next section is React and real world project discussion.
+Question one, explain an enterprise React project have you have worked on. What are embedding and vector search? What is hybrid search 
+in Azure AI Search? How would you reduce hallucination in RAG application? 
+How would you add human in loop approval to an AI agent?
 
 
-
-
+capegemini l round L2 interview LLM fundamentals question one read yourself on LLM from one to five.
+Question two what are model parameters in an LLM? Question three what is temperature and how it is different?
+Question three what is temperature and how does it affect LLM responses? Question four what is the difference between AI,
+machine learning, deep learning, and generative AI? Question five how does LLM generate responses? Question six why have LLMs such as 
+GPT become so popular in recent years? Section two RAG and Azure Search AI. What is RAG and why do we need it? What is the difference
+between RAG, standard RAG and advanced RAG? What is hybrid search Question four, how did you improve the accuracy of RAG application?
+How would you reduce latency in an LLM application? How would you handle hallucinations in production-grade applications? Next question 
+is agentic AI and framework. Question one, what is the difference between a single agent and a multi-agent system? How would you design 
+a multi-agent architecture. Question four, okay, question three. How have you worked with LangChain and LangGraph? 
+Question four, how does memory work in LangChain? Question five, what is semantic kernel and how have you used it? Question six, 
+how did you decide whether agents should be, should use the same LLM or different LLM? Next section is Azure AI and real-time data. 
+What is Azure AI Foundry? How do you use to build GenAI application? How would you build an application that answers questions about 
+current weather or yesterday's weather? Can an LLM independently provide real-time information if an LLM does not know how recent information?
+How would you provide required data without retraining the model every day? Can LLM independently provide real-time information? Section five, multi-agent design system. System design. 
+Consider a Kubernetes autonomous operation agent that detects incident and diagnoses failures, identifies the root cause and performs remediation
 
 
 
