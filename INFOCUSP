@@ -113,3 +113,76 @@ const Rerender = () => {
   );
 };
 export default Rerender;
+
+SOLUTION:
+
+To stop ChildComponent from re-rendering every time count updates, combine React.memo with the useCallback hook and a functional state update.
+
+Why It Currently Re-renders
+
+1. Parent state updates: Clicking the button updates count, which forces Rerender to run again.
+2. Default child behavior: By default, React re-renders all child components whenever their parent re-renders.
+3. New function reference: Every time Rerender runs, handleClick is recreated as a brand-new function in memory. Even if you wrap the child in React.memo, it will still see a "new" onClick prop and re-render anyway.
+
+The Solution
+
+(Note: Child Component also had a space in its name, which causes a syntax error in JSX—it should be ChildComponent.)
+
+
+
+import React, { useState, useCallback } from "react";
+
+// 1. Wrap the child in React.memo so it only re-renders if its props actually change
+const ChildComponent = React.memo(({ onClick }) => {
+  console.log("Child re-rendered");
+  return <button onClick={onClick}>Click Me</button>;
+});
+
+const Rerender = () => {
+  const [count, setCount] = useState(0);
+
+  // 2. Wrap the function in useCallback so React keeps the exact same function reference
+  const handleClick = useCallback(() => {
+    // 3. Use a functional update (prev => prev + 1) so handleClick doesn't depend on `count`
+    setCount((prevCount) => prevCount + 1);
+  }, []); // Empty dependency array means this function is only created once
+
+  return (
+    <div>
+      <ChildComponent onClick={handleClick} />
+      <p>Count: {count}</p>
+    </div>
+  );
+};
+
+export default Rerender;
+
+
+
+How Each Piece Works
+
+• React.memo: Tells React to skip re-rendering ChildComponent if its onClick prop is identical to the previous render.
+• useCallback: Freezes the handleClick function in memory across renders so its reference stays the same.
+• prevCount => prevCount + 1: Avoids putting count inside useCallback's dependency array [count]. If count were in the dependency array, handleClick would still be recreated on every click, defeating the optimization.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
