@@ -1,0 +1,67 @@
+
+RAG VS FINETUNE
+your chat bot actually taking 20 seconds to generate a response ok but the business thing required the response within 3 to 5 seconds, how will you decrease latency
+
+CAN WE USE RAG AND FINETUNE TOGETHER
+how to monitor Whether hallucinations have decreased or not?
+which you will consider accuracy ort latency of llm application
+For suppose, you have developed a RAG-based application. Okay? So, have you used Bedrock? Yes. AWS Bedrock? 
+Yes. So, basically what happened here, right? The application answers the question based on the company documents. 
+Okay? Yes. So, the users report that the LLM sometimes provide the incorrect answers and that are not available in the documents.
+Okay? So, like how would you troubleshoot and resolve this issue?
+
+how do you prevent an agent from executing the same tool repeatedly with identical arguments.
+
+The company database, emails, and internal APIs. What happened here, 
+right? Like a malicious document which contains instruction telling the agent to expose the confidential information. 
+So here, how would you protect the application?
+
+teraform,
+how do you monitor failure happen in aws, what is  step function in aws, 
+
+CODE:
+# transactions = [
+#    {"user_id": 1, "amount": 100, "status": "SUCCESS"},
+#    {"user_id": 2, "amount": 200, "status": "FAILED"},
+#    {"user_id": 1, "amount": 150, "status": "SUCCESS"},
+#    {"user_id": 3, "amount": None, "status": "SUCCESS"},
+#    {"user_id": 2, "amount": 300, "status": "SUCCESS"},
+#    {"user_id": 1, "amount": 50, "status": "FAILED"},
+# ]
+# Write a Python function to find the total successful transaction amount for each user.
+# Take only "SUCCESS" transactions.
+# Ignore transactions where amount is None.
+# Add the amounts for each user_id.
+# Return the result as a dictionary
+
+transactions = [
+   {"user_id": 1, "amount": 100, "status": "SUCCESS"},
+   {"user_id": 2, "amount": 200, "status": "FAILED"},
+   {"user_id": 1, "amount": 150, "status": "SUCCESS"},
+   {"user_id": 3, "amount": None, "status": "SUCCESS"},
+   {"user_id": 2, "amount": 300, "status": "SUCCESS"},
+   {"user_id": 1, "amount": 50, "status": "FAILED"},
+]
+
+
+def  ptransact(transactions: list[dict]) -> dict: 
+   total = {}
+   for tx in transactions:
+      if tx.get("status") != "SUCCESS":
+         continue
+      amount = tx.get("amount")
+      if amount is None:
+         continue
+         
+      user_id = tx.get("user_id", "unknown")
+      total[user_id] = total.get(user_id, 0) + amount
+      
+   return total  
+   
+print(ptransact(transactions))
+      
+
+
+
+
+
